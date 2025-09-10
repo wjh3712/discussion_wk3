@@ -1,0 +1,15 @@
+body {
+    background-color: beige;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+header {
+    font-weight: bold;
+}
+
+img {
+    width: 30%;
+    height: 30%;
+    border: 20px;
+}
+
